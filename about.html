@@ -1,0 +1,1507 @@
+<!DOCTYPE html>
+<html lang="de">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+      <title>
+      Über Uns – Autoankauf Deutschland | Professioneller Autoankauf Service seit 15+ Jahren
+    </title>
+    <meta
+      name="description"
+      content="Entdecken Sie Autoankauf Deutschland – Ihr vertrauensvoller Partner für fairen Autoankauf. Über 15 Jahre Erfahrung, mehr als 15.000 zufriedene Kunden und eine Empfehlungsrate von 94%."
+    />
+
+    <!-- Google Fonts -->
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+
+    <style>
+      * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+        font-family: "Inter", sans-serif;
+      }
+
+      body {
+        background: #fff;
+        color: #0f172a;
+        line-height: 1.7;
+        overflow-x: hidden;
+      }
+
+      /* Navigation Styles */
+      nav {
+        width: 100%;
+        position: fixed;
+        top: 0;
+        left: 0;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        padding: 15px 50px;
+        background: #fff;
+        box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+        z-index: 1000;
+        height: 70px;
+      }
+      nav .logo {
+        color: #38bdf8;
+        font-weight: bold;
+        font-size: 1.5rem;
+        background: none;
+        -webkit-background-clip: initial;
+        -webkit-text-fill-color: initial;
+      }
+      nav ul {
+        list-style: none;
+        display: flex;
+        gap: 30px;
+      }
+      nav ul li a {
+        color: #0f172a;
+        text-decoration: none;
+        transition: 0.3s;
+        font-weight: normal;
+      }
+      nav ul li a:hover {
+        color: #38bdf8;
+      }
+      nav ul li a::after {
+        display: none;
+      }
+      .dropdown {
+        position: relative;
+        display: inline-block;
+      }
+      .dropdown-content {
+        display: none;
+        position: absolute;
+        background-color: #fff;
+        min-width: 200px;
+        box-shadow: 0px 8px 16px 0px rgba(0, 0, 0, 0.2);
+        z-index: 1001;
+        border-radius: 8px;
+        padding: 10px 0;
+        max-height: 300px;
+        overflow-y: auto;
+        opacity: 1;
+        visibility: visible;
+        transform: none;
+      }
+
+      .dropdown:hover .dropdown-content {
+        display: block;
+      }
+
+      .dropdown-content a {
+        color: #0f172a;
+        padding: 12px 16px;
+        text-decoration: none;
+        display: block;
+        transition: 0.3s;
+      }
+
+      .dropdown-content a:hover {
+        background-color: #f8f9fa;
+        color: #38bdf8;
+      }
+
+      nav .login-btn {
+        padding: 8px 20px;
+        border: none;
+        border-radius: 8px;
+        background: #38bdf8;
+        color: #0f172a;
+        cursor: pointer;
+        transition: 0.3s;
+        font-weight: bold;
+        text-decoration: none;
+      }
+
+      nav .login-btn:hover {
+        background: #0ea5e9;
+        transform: scale(1.05);
+      }
+
+      .mobile-admin {
+        display: none;
+      }
+
+      .menu-toggle {
+        display: none;
+        background: transparent;
+        border: 1px solid #e5e7eb;
+        padding: 8px 10px;
+        border-radius: 8px;
+        cursor: pointer;
+      }
+
+      /* Hero Showcase Section - Responsive Image */
+      .showcase-hero {
+        height: 100vh;
+        min-height: 600px;
+        position: relative;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        text-align: center;
+        color: white;
+        padding: 0 20px;
+        overflow: hidden;
+      }
+
+      .showcase-bg {
+        position: absolute;
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 100%;
+        z-index: -1;
+      }
+
+      .showcase-bg::before {
+        content: "";
+        position: absolute;
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 100%;
+        background: linear-gradient(rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0.4));
+        z-index: 1;
+      }
+
+      .showcase-image {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+        object-position: center;
+      }
+
+      .showcase-content {
+        max-width: 800px;
+        animation: fadeInUp 1s ease;
+        position: relative;
+        z-index: 2;
+      }
+
+      .showcase-content h1 {
+        font-size: 4rem;
+        margin-bottom: 1.5rem;
+        font-weight: 800;
+        line-height: 1.1;
+        text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5);
+        padding-top: 0;
+      }
+
+      .showcase-content p {
+        font-size: 1.4rem;
+        margin-bottom: 2.5rem;
+        opacity: 0.95;
+        text-shadow: 1px 1px 2px rgba(0, 0, 0, 0.5);
+      }
+
+      .showcase-btn {
+        display: inline-flex;
+        align-items: center;
+        gap: 12px;
+        background: #38bdf8;
+        color: #0f172a;
+        padding: 12px 28px;
+        border-radius: 8px;
+        text-decoration: none;
+        font-weight: 700;
+        font-size: 1.1rem;
+        transition: 0.3s;
+        border: none;
+        cursor: pointer;
+      }
+
+      .showcase-btn:hover {
+        background: #0ea5e9;
+        transform: scale(1.05);
+      } /* Modern Header with White Background */
+      .about-hero {
+        background: #fff;
+        color: #0f172a;
+        padding: 140px 20px 100px;
+        text-align: center;
+        position: relative;
+        overflow: hidden;
+        min-height: 80vh;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        border-bottom: 1px solid #e5e7eb;
+      }
+
+      .about-hero::before {
+        content: "";
+        position: absolute;
+        top: 0;
+        left: 0;
+        right: 0;
+        bottom: 0;
+        background: #fff;
+      }
+
+      .hero-content {
+        max-width: 800px;
+        position: relative;
+        z-index: 2;
+      }
+
+      .hero-badge {
+        display: inline-block;
+        background: #38bdf8;
+        color: #0f172a;
+        padding: 12px 28px;
+        border-radius: 8px;
+        font-weight: 600;
+        margin-bottom: 30px;
+        font-size: 0.9rem;
+      }
+      .about-hero h1 {
+        font-size: 3rem;
+        margin-bottom: 25px;
+        font-weight: 800;
+        line-height: 1.1;
+        color: #38bdf8;
+      }
+
+      .about-hero p {
+        font-size: 1.2rem;
+        color: #0f172a;
+        margin-bottom: 40px;
+        font-weight: 400;
+      }
+
+      .hero-stats {
+        display: grid;
+        grid-template-columns: repeat(4, 1fr);
+        gap: 30px;
+        margin-top: 60px;
+      }
+
+      .hero-stat {
+        text-align: center;
+      }
+
+      .hero-stat-number {
+        font-size: 2.5rem;
+        font-weight: 800;
+        margin-bottom: 8px;
+        color: #38bdf8;
+      }
+
+      .hero-stat-label {
+        font-size: 0.9rem;
+        color: #9ca3af;
+        font-weight: 500;
+      }
+
+      /* Modern Cards Section */
+      .features-section {
+        padding: 120px 20px;
+        background: #fff;
+      }
+
+      .section-header {
+        text-align: center;
+        max-width: 600px;
+        margin: 0 auto 80px;
+      }
+
+      .section-header h2 {
+        font-size: 2.5rem;
+        color: #38bdf8;
+        margin-bottom: 20px;
+        font-weight: 700;
+      }
+
+      .section-header p {
+        font-size: 1.2rem;
+        color: #0f172a;
+        line-height: 1.8;
+      }
+
+      .features-grid {
+        max-width: 1200px;
+        margin: 0 auto;
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+        gap: 40px;
+      }
+
+      .feature-card {
+        background: #fff;
+        padding: 30px;
+        border-radius: 12px;
+        box-shadow: 0 8px 24px rgba(0, 0, 0, 0.06);
+        transition: all 0.3s ease;
+        position: relative;
+        overflow: hidden;
+        border: 1px solid #e5e7eb;
+        opacity: 0;
+        transform: translateY(20px);
+      }
+
+      .feature-card::before {
+        content: "";
+        position: absolute;
+        top: 0;
+        left: 0;
+        right: 0;
+        height: 4px;
+        background: #38bdf8;
+      }
+
+      .feature-card:hover {
+        transform: translateY(-10px);
+        box-shadow: 0 12px 30px rgba(0, 0, 0, 0.1);
+        border-color: #38bdf8;
+      }
+
+      .feature-icon {
+        width: 60px;
+        height: 60px;
+        background: #38bdf8;
+        border-radius: 8px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        margin-bottom: 20px;
+        font-size: 2rem;
+        color: #fff;
+      }
+
+      .feature-card h3 {
+        font-size: 1.6rem;
+        color: #1f2937;
+        margin-bottom: 15px;
+        font-weight: 700;
+      }
+
+      .feature-card p {
+        color: #6b7280;
+        line-height: 1.7;
+        font-size: 1.05rem;
+      }
+
+      /* Timeline Section */
+      .timeline-section {
+        padding: 120px 20px;
+        background: #f8fafc;
+        position: relative;
+      }
+
+      .timeline {
+        max-width: 1000px;
+        margin: 0 auto;
+        position: relative;
+      }
+
+      .timeline::before {
+        content: "";
+        position: absolute;
+        left: 50%;
+        top: 0;
+        bottom: 0;
+        width: 3px;
+        background: linear-gradient(180deg, #4ade80, #8b5cf6);
+        transform: translateX(-50%);
+      }
+
+      .timeline-item {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        margin-bottom: 80px;
+        position: relative;
+        opacity: 0;
+        transform: translateX(-50px);
+      }
+
+      .timeline-item:nth-child(even) {
+        transform: translateX(50px);
+      }
+
+      .timeline-item:nth-child(odd) {
+        flex-direction: row;
+      }
+
+      .timeline-item:nth-child(even) {
+        flex-direction: row-reverse;
+      }
+
+      .timeline-content {
+        background: #ffffff;
+        padding: 40px;
+        border-radius: 20px;
+        box-shadow: 0 10px 40px rgba(0, 0, 0, 0.08);
+        width: 45%;
+        position: relative;
+        border: 1px solid #f3f4f6;
+      }
+
+      .timeline-content::before {
+        content: "";
+        position: absolute;
+        top: 50%;
+        width: 20px;
+        height: 20px;
+        background: #4ade80;
+        border-radius: 50%;
+        transform: translateY(-50%);
+        box-shadow: 0 0 0 4px #f8fafc, 0 0 0 6px #4ade80;
+      }
+
+      .timeline-item:nth-child(odd) .timeline-content::before {
+        right: -60px;
+      }
+
+      .timeline-item:nth-child(even) .timeline-content::before {
+        left: -60px;
+      }
+
+      .timeline-year {
+        font-size: 1rem;
+        font-weight: 700;
+        color: #8b5cf6;
+        margin-bottom: 10px;
+        text-transform: uppercase;
+        letter-spacing: 1px;
+      }
+
+      .timeline-content h3 {
+        font-size: 1.4rem;
+        color: #1f2937;
+        margin-bottom: 15px;
+        font-weight: 700;
+      }
+
+      .timeline-content p {
+        color: #6b7280;
+        line-height: 1.6;
+      }
+
+      /* Team Section */
+      .team-section {
+        padding: 120px 20px;
+        background: #ffffff;
+      }
+
+      .team-grid {
+        max-width: 1200px;
+        margin: 0 auto;
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+        gap: 40px;
+      }
+
+      .team-member {
+        background: #ffffff;
+        border-radius: 24px;
+        overflow: hidden;
+        box-shadow: 0 10px 40px rgba(0, 0, 0, 0.08);
+        transition: all 0.4s ease;
+        position: relative;
+        border: 1px solid #f3f4f6;
+        opacity: 0;
+        transform: translateY(30px);
+      }
+
+      .team-member:hover {
+        transform: translateY(-10px);
+        box-shadow: 0 25px 60px rgba(0, 0, 0, 0.15);
+      }
+
+      .member-image {
+        height: 300px;
+        background: #38bdf8;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        font-size: 4rem;
+        color: white;
+        position: relative;
+        overflow: hidden;
+      }
+
+      .member-image::before {
+        content: "";
+        position: absolute;
+        top: 0;
+        left: -100%;
+        width: 100%;
+        height: 100%;
+        background: linear-gradient(
+          90deg,
+          transparent,
+          rgba(255, 255, 255, 0.2),
+          transparent
+        );
+        transition: left 0.5s;
+      }
+
+      .team-member:hover .member-image::before {
+        left: 100%;
+      }
+
+      .member-info {
+        padding: 30px;
+        text-align: center;
+      }
+
+      .member-info h3 {
+        font-size: 1.3rem;
+        color: #0f172a;
+        margin-bottom: 8px;
+        font-weight: 700;
+      }
+
+      .member-role {
+        color: #38bdf8;
+        font-weight: 600;
+        margin-bottom: 15px;
+        font-size: 0.95rem;
+      }
+
+      .member-desc {
+        color: #0f172a;
+        font-size: 0.95rem;
+        line-height: 1.6;
+      }
+
+      /* CTA Section */
+      .cta-section {
+        padding: 120px 20px;
+        background: linear-gradient(135deg, #f8fafc 0%, #ffffff 100%);
+        color: #1f2937;
+        text-align: center;
+        position: relative;
+        overflow: hidden;
+        border-top: 1px solid #e5e7eb;
+      }
+
+      .cta-section::before {
+        content: "";
+        position: absolute;
+        top: 0;
+        left: 0;
+        right: 0;
+        bottom: 0;
+        background: radial-gradient(
+            circle at 30% 70%,
+            rgba(74, 222, 128, 0.05) 0%,
+            transparent 50%
+          ),
+          radial-gradient(
+            circle at 70% 30%,
+            rgba(139, 92, 246, 0.05) 0%,
+            transparent 50%
+          );
+      }
+
+      .cta-content {
+        max-width: 600px;
+        margin: 0 auto;
+        position: relative;
+        z-index: 2;
+        opacity: 0;
+        transform: translateY(30px);
+      }
+
+      .cta-content h2 {
+        font-size: 3.2rem;
+        margin-bottom: 20px;
+        font-weight: 800;
+        color: #1f2937;
+      }
+
+      .cta-content p {
+        font-size: 1.3rem;
+        margin-bottom: 40px;
+        color: #6b7280;
+        font-weight: 400;
+      }
+
+      .cta-button {
+        display: inline-flex;
+        align-items: center;
+        gap: 12px;
+        background: #38bdf8;
+        color: #0f172a;
+        padding: 12px 28px;
+        border-radius: 8px;
+        text-decoration: none;
+        font-weight: 700;
+        font-size: 1.1rem;
+        transition: 0.3s;
+        border: none;
+        cursor: pointer;
+      }
+
+      .cta-button:hover {
+        background: #0ea5e9;
+        transform: scale(1.05);
+      }
+
+      /* Footer Styles */
+      footer {
+        background: linear-gradient(135deg, #0f172a, #1e293b);
+        color: white;
+        padding: 80px 20px 40px;
+        position: relative;
+        overflow: hidden;
+      }
+
+      .footer-bg {
+        position: absolute;
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 100%;
+        background: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 1000"><polygon fill="rgba(56,189,248,0.05)" points="0,1000 1000,0 1000,1000"/></svg>');
+        background-size: cover;
+        opacity: 0.3;
+      }
+
+      .footer-content {
+        max-width: 1200px;
+        margin: 0 auto;
+        display: grid;
+        grid-template-columns: repeat(4, 1fr);
+        gap: 3.125rem;
+        position: relative;
+        z-index: 2;
+        text-align: left;
+      }
+
+      .footer-section h3 {
+        font-size: 1.6rem;
+        margin-bottom: 25px;
+        color: #38bdf8;
+        font-weight: 700;
+      }
+
+      .footer-section p,
+      .footer-section a {
+        color: #ffffff;
+        margin-bottom: 0.8rem;
+        display: block;
+        text-decoration: none;
+        transition: color 0.3s ease;
+        font-size: 1.05rem;
+        line-height: 2;
+      }
+
+      .footer-section a:hover {
+        color: #38bdf8;
+      }
+
+      .social-links {
+        display: flex;
+        gap: 1.5rem;
+        margin-top: 1.5rem;
+        justify-content: flex-start;
+      }
+
+      .social-link {
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        width: 44px;
+        height: 44px;
+        background: rgba(255, 255, 255, 0.1);
+        border-radius: 50%;
+        transition: all 0.3s ease;
+        text-decoration: none;
+        background: #38bdf8;
+        color: #0f172a;
+      }
+      
+      .social-link svg {
+        width: 24px;
+        height: 24px;
+      }
+      
+      .whatsapp-link {
+        background: rgba(37, 211, 102, 0.1) !important;
+      }
+      
+      .whatsapp-link svg {
+        fill: #25D366;
+      }
+
+      .social-link:hover {
+        background: #0ea5e9;
+        transform: scale(1.05);
+      }
+      
+      .whatsapp-link:hover {
+        background: #25D366 !important;
+      }
+      
+      .whatsapp-link:hover svg {
+        fill: white;
+      }
+
+      .footer-bottom {
+        max-width: 1200px;
+        margin: 3.75rem auto 0;
+        padding-top: 2.5rem;
+        border-top: 2px solid rgba(56, 189, 248, 0.3);
+        text-align: center;
+        color: #ffffff;
+        position: relative;
+        z-index: 1;
+        font-size: 1.1rem;
+      }
+
+      /* Footer Responsive Design */
+      @media (max-width: 992px) {
+        .footer-content {
+          grid-template-columns: repeat(2, 1fr);
+          gap: 3rem;
+        }
+      }
+
+      @media (max-width: 768px) {
+        .footer-content {
+          grid-template-columns: 1fr;
+          gap: 2.5rem;
+          text-align: center;
+        }
+        
+        .social-links {
+          justify-content: center;
+        }
+        
+        footer {
+          padding: 50px 20px 25px;
+        }
+        
+        .footer-section h3 {
+          font-size: 1.2rem;
+          margin-bottom: 1.2rem;
+        }
+        
+        .footer-section p,
+        .footer-section a {
+          font-size: 0.95rem;
+        }
+      }
+
+      @media (max-width: 576px) {
+        .footer-content {
+          gap: 2rem;
+        }
+        
+        .footer-section h3 {
+          font-size: 1.1rem;
+        }
+        
+        .footer-section p,
+        .footer-section a {
+          font-size: 0.9rem;
+        }
+        
+        .social-links {
+          gap: 1rem;
+        }
+        
+        .social-link {
+          width: 40px;
+          height: 40px;
+          font-size: 1.1rem;
+        }
+      }
+
+      /* Animation Classes */
+      .animate-on-scroll {
+        opacity: 0;
+        transition: all 0.8s ease;
+      }
+
+      .fade-in {
+        opacity: 1;
+        transform: translateY(0) !important;
+      }
+
+      .slide-in-left {
+        opacity: 1;
+        transform: translateX(0) !important;
+      }
+
+      .slide-in-right {
+        opacity: 1;
+        transform: translateX(0) !important;
+      }
+
+      /* Responsive Design */
+      @media (max-width: 1200px) {
+        .showcase-content h1 {
+          font-size: 3.5rem;
+        }
+
+        .about-hero h1 {
+          font-size: 3.8rem;
+        }
+      }
+
+      @media (max-width: 992px) {
+        .showcase-content h1 {
+          font-size: 3rem;
+        }
+
+        .showcase-content p {
+          font-size: 1.2rem;
+        }
+
+        .about-hero h1 {
+          font-size: 3.2rem;
+        }
+      }
+
+      @media (max-width: 768px) {
+        .menu-toggle {
+          display: block;
+        }
+
+        #mainMenu {
+          display: none;
+          position: absolute;
+          top: 100%;
+          left: 0;
+          right: 0;
+          background: white;
+          flex-direction: column;
+          padding: 1rem;
+          box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+          border-top: 1px solid #e5e7eb;
+        }
+
+        #mainMenu.active {
+          display: flex;
+        }
+
+        .mobile-admin {
+          display: block;
+        }
+
+        .desktop-admin {
+          display: none;
+        }
+
+        .showcase-hero {
+          height: 80vh;
+          min-height: 500px;
+        }
+
+        .showcase-content h1 {
+          font-size: 2.5rem;
+          padding-top: 30px;
+        }
+
+        .showcase-content p {
+          font-size: 1.1rem;
+        }
+
+        .showcase-btn {
+          padding: 15px 35px;
+          font-size: 1rem;
+        }
+
+        .about-hero h1 {
+          font-size: 2.8rem;
+        }
+
+        .hero-stats {
+          grid-template-columns: repeat(2, 1fr);
+          gap: 20px;
+        }
+
+        .features-grid {
+          grid-template-columns: 1fr;
+        }
+
+        .timeline::before {
+          left: 30px;
+        }
+
+        .timeline-item {
+          flex-direction: row !important;
+          justify-content: flex-start;
+          padding-left: 60px;
+          transform: translateX(-30px) !important;
+        }
+
+        .timeline-content {
+          width: 100%;
+        }
+
+        .timeline-content::before {
+          left: -50px !important;
+          right: auto !important;
+        }
+
+        .section-header h2 {
+          font-size: 2.4rem;
+        }
+
+        .cta-content h2 {
+          font-size: 2.4rem;
+        }
+      }
+
+      @media (max-width: 576px) {
+        .showcase-hero {
+          height: 70vh;
+          min-height: 450px;
+        }
+
+        .showcase-content h1 {
+          font-size: 2rem;
+          padding-top: 30px;
+        }
+
+        .showcase-content p {
+          font-size: 1rem;
+        }
+
+        .showcase-btn {
+          padding: 12px 30px;
+          font-size: 0.9rem;
+        }
+
+        .about-hero h1 {
+          font-size: 2.2rem;
+        }
+
+        .about-hero p {
+          font-size: 1.1rem;
+        }
+
+        .hero-stats {
+          grid-template-columns: 1fr;
+          gap: 15px;
+        }
+
+        .hero-stat-number {
+          font-size: 2rem;
+        }
+      }
+
+      @media (max-width: 400px) {
+        .showcase-hero {
+          height: 60vh;
+          min-height: 400px;
+        }
+
+        .showcase-content h1 {
+          font-size: 1.8rem;
+          padding-top: 30px;
+        }
+      }
+
+      /* Animations - فقط عند التحميل */
+      @keyframes fadeInUp {
+        from {
+          opacity: 0;
+          transform: translateY(30px);
+        }
+        to {
+          opacity: 1;
+          transform: translateY(0);
+        }
+      }
+
+      .animate-on-load {
+        animation: fadeInUp 0.8s ease forwards;
+      }
+
+      .delay-100 {
+        animation-delay: 0.1s;
+      }
+      .delay-200 {
+        animation-delay: 0.2s;
+      }
+      .delay-300 {
+        animation-delay: 0.3s;
+      }
+      .delay-400 {
+        animation-delay: 0.4s;
+      }
+      .delay-500 {
+        animation-delay: 0.5s;
+      }
+
+      /* Mobile Responsiveness */
+      @media (max-width: 900px) {
+        nav {
+          padding: 15px 20px;
+          flex-direction: row;
+          justify-content: space-between;
+          align-items: center;
+        }
+        .menu-toggle {
+          display: inline-block;
+        }
+        nav ul {
+          display: none;
+          position: absolute;
+          top: 100%;
+          left: 0;
+          right: 0;
+          background: #fff;
+          flex-direction: column;
+          gap: 12px;
+          padding: 20px;
+          box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+          z-index: 1000;
+        }
+        nav.open ul {
+          display: flex;
+        }
+        /* Show mobile admin button in mobile menu */
+        .mobile-admin {
+          display: block;
+        }
+        .mobile-admin .login-btn {
+          width: 100%;
+          text-align: center;
+        }
+        /* Hide desktop admin button */
+        .desktop-admin {
+          display: none;
+        }
+      }
+    </style>
+    <script>
+      // Mobile menu toggle
+      document
+        .querySelector(".menu-toggle")
+        .addEventListener("click", function () {
+          document.querySelector("nav").classList.toggle("open");
+        });
+
+      // Login alert
+      function showLoginAlert() {
+        alert("Bitte melden Sie sich als Administrator an, um fortzufahren.");
+      }
+    </script>
+  </head>
+  <body>
+    <!-- Navigation -->
+    <nav role="navigation" aria-label="Hauptnavigation">
+      <div class="logo">Autoankauf</div>
+      <button class="menu-toggle" aria-label="Menü">Menü</button>
+      <ul id="mainMenu">
+        <li><a href="index.html#home">Startseite</a></li>
+        <li><a href="about.html">Über Uns</a></li>
+        <li class="dropdown">
+          <a href="index.html#cities" aria-haspopup="true" aria-expanded="false" tabindex="0">Städte</a>
+          <div class="dropdown-content" id="citiesDropdown" role="menu">
+            <!-- Städte werden per JavaScript befüllt -->
+          </div>
+        </li>
+        <li><a href="index.html#our-purchases">Unsere Ankäufe</a></li>
+        <li><a href="index.html#contact">Kontakt</a></li>
+        <li><a href="impressum.html">Impressum</a></li>
+        <li class="mobile-admin">
+          <a href="login.php" class="login-btn" onclick="showLoginAlert()"
+            >Admin-Anmeldung</a
+          >
+        </li>
+      </ul>
+      <a
+        href="login.php"
+        class="login-btn desktop-admin"
+        onclick="showLoginAlert()"
+        >Admin-Anmeldung</a
+      >
+    </nav>
+
+    <!-- Showcase Hero Section with Responsive Image -->
+    <section class="showcase-hero">
+      <div class="showcase-bg">
+        <img
+          src="https://images.unsplash.com/photo-1555215695-3004980ad54e?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=2070&q=80"
+          alt="Luxus Auto - Autoankauf Deutschland"
+          class="showcase-image"
+        />
+      </div>
+      <div class="showcase-content">
+        <h1>Ihr Auto. Ihr Preis. Unsere Exzellenz.</h1>
+        <p>
+          Deutschlands führender Premium-Ankaufsservice für faire Preise und
+          herausragenden, persönlichen Service – seit über 15 Jahren Ihr vertrauensvoller Partner
+        </p>
+        <a href="#contact" class="showcase-btn"
+          >Kostenlose Bewertung anfordern</a
+        >
+      </div>
+    </section>
+
+    <!-- Modern Hero Section -->
+    <section class="about-hero">
+      <div class="hero-content">
+        <div class="hero-badge animate-on-load">PREMIUM AUTOANkAUF</div>
+        <h1 class="animate-on-load delay-100">
+          Exzellenz im <span style="display: block">Autoverkauf</span>
+        </h1>
+        <p class="animate-on-load delay-200">
+          Wo Innovation auf bewährte Tradition trifft – Seit über 15 Jahren setzen wir kontinuierlich neue
+          Standards im deutschen Autoankauf und schaffen Vertrauen durch Transparenz und Fairness
+        </p>
+
+        <div class="hero-stats">
+          <div class="hero-stat animate-on-load delay-300">
+            <div class="hero-stat-number">15+</div>
+            <div class="hero-stat-label">Jahre Expertise</div>
+          </div>
+          <div class="hero-stat animate-on-load delay-350">
+            <div class="hero-stat-number">15.000+</div>
+            <div class="hero-stat-label">Glückliche Kunden</div>
+          </div>
+          <div class="hero-stat animate-on-load delay-400">
+            <div class="hero-stat-number">94%</div>
+            <div class="hero-stat-label">Empfehlungsrate</div>
+          </div>
+          <div class="hero-stat animate-on-load delay-450">
+            <div class="hero-stat-number">24h</div>
+            <div class="hero-stat-label">Express-Service</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Features Section -->
+    <section class="features-section">
+      <div class="section-header animate-on-scroll">
+        <h2>Ihre Vorteile auf einen Blick</h2>
+        <p>
+          Entdecken Sie, warum wir der vertrauenswürdigste und zuverlässigste Partner für Ihren
+          Autoverkauf sind – mit über 15.000 zufriedenen Kunden und einer Empfehlungsrate von 94%
+        </p>
+      </div>
+
+      <div class="features-grid">
+        <div class="feature-card animate-on-scroll">
+          <div class="feature-icon"></div>
+          <h3>Top-Preis Garantie</h3>
+          <p>
+            Wir bieten nachweislich die höchsten Ankaufspreise - bis zu 25% über
+            Marktniveau durch unser exklusives Händlernetzwerk.
+          </p>
+        </div>
+
+        <div class="feature-card animate-on-scroll">
+          <div class="feature-icon"></div>
+          <h3>Blitzschnelle Abwicklung</h3>
+          <p>
+            Bewertung in 120 Minuten, Abholung in 48 Stunden, Sofortzahlung.
+            Revolutionäre Geschwindigkeit im Autoverkauf.
+          </p>
+        </div>
+
+        <div class="feature-card animate-on-scroll">
+          <div class="feature-icon"></div>
+          <h3>Vollumfänglicher Service</h3>
+          <p>
+            Von der professionellen Bewertung über die persönliche Beratung bis hin zur reibungslosen Übergabe – wir begleiten Sie durch den gesamten Verkaufsprozess.
+          </p>
+        </div>
+
+        <div class="feature-card animate-on-scroll">
+          <div class="feature-icon"></div>
+          <h3>Expertise auf höchstem Niveau</h3>
+          <p>
+            Unsere zertifizierten Master-Gutachter mit durchschnittlich 15
+            Jahren Berufserfahrung garantieren maximale Fairness.
+          </p>
+        </div>
+
+        <div class="feature-card animate-on-scroll">
+          <div class="feature-icon"></div>
+          <h3>Deutschlandweite Präsenz</h3>
+          <p>
+             Abholung in über 500 Städten. Egal ob Metropole oder
+            Landkreis - wir sind für Sie da.
+          </p>
+        </div>
+
+        <div class="feature-card animate-on-scroll">
+          <div class="feature-icon"></div>
+          <h3>Fünf-Sterne Service</h3>
+          <p>
+            Persönlicher Concierge, flexible Termine rund um die Uhr und
+            Premium-Betreuung vom ersten Kontakt an.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Timeline Section -->
+    <section class="timeline-section">
+      <div class="section-header animate-on-scroll">
+        <h2>Unsere Erfolgsgeschichte</h2>
+        <p>Von der visionären Gründungsidee zum führenden Premium-Anbieter im deutschen Autoankauf – eine Reise voller Innovation und Kundenzufriedenheit</p>
+      </div>
+
+      <div class="timeline">
+        <div class="timeline-item animate-on-scroll">
+          <div class="timeline-content">
+            <div class="timeline-year">2009</div>
+            <h3>Die Vision beginnt</h3>
+            <p>
+              Gründung mit dem Ziel, Transparenz und Fairness in den Automarkt
+              zu bringen.
+            </p>
+          </div>
+        </div>
+
+        <div class="timeline-item animate-on-scroll">
+          <div class="timeline-content">
+            <div class="timeline-year">2012</div>
+            <h3>Erste Meilensteine</h3>
+            <p>
+              Expansion in Norddeutschland und Aufbau eines elitären
+              Experten-Netzwerks.
+            </p>
+          </div>
+        </div>
+
+        <div class="timeline-item animate-on-scroll">
+          <div class="timeline-content">
+            <div class="timeline-year">2015</div>
+            <h3>Digitale Revolution</h3>
+            <p>
+              Einführung der revolutionären Online-Plattform für noch mehr
+              Kundennutzen.
+            </p>
+          </div>
+        </div>
+
+        <div class="timeline-item animate-on-scroll">
+          <div class="timeline-content">
+            <div class="timeline-year">2020</div>
+            <h3>Nationale Expansion</h3>
+            <p>
+              Vollständige Bundesweite Abdeckung 
+            </p>
+          </div>
+        </div>
+
+        <div class="timeline-item animate-on-scroll">
+          <div class="timeline-content">
+            <div class="timeline-year">2024</div>
+            <h3>Ankauf aller Arten von Autos und LKWs</h3>
+            <p>
+             Ankauf von Pkw und Lkw aller Art in allen Regionen Deutschlands, in der Stadt und auf dem Land.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Team Section -->
+    <section class="team-section">
+      <div class="section-header animate-on-scroll">
+        <h2>Die Macher hinter dem Erfolg</h2>
+        <p>
+          Lernen Sie die erfahrenen Experten kennen, die Ihren Autoverkauf zu einem unvergesslich positiven Erlebnis machen
+        </p>
+      </div>
+
+      <div class="team-grid">
+        <div class="team-member animate-on-scroll">
+          <div class="member-info">
+            <h3>Alexander Schmidt</h3>
+            <div class="member-role">Founder & CEO</div>
+            <p class="member-desc">
+              Visionär mit 20+ Jahren Branchenerfahrung, treibende Kraft hinter
+              unserer Erfolgsstory.
+            </p>
+          </div>
+        </div>
+
+        <div class="team-member animate-on-scroll">
+          <div class="member-info">
+            <h3>Isabella Weber</h3>
+            <div class="member-role">Head of Customer Excellence</div>
+            <p class="member-desc">
+              Perfektionistin im Kundenservice mit 12 Jahren Erfahrung in
+              Premium-Segmenten.
+            </p>
+          </div>
+        </div>
+
+        <div class="team-member animate-on-scroll">
+          <div class="member-info">
+            <h3>Maximilian Braun</h3>
+            <div class="member-role">Chief Automotive Expert</div>
+            <p class="member-desc">
+              Zertifizierter Master-Gutachter mit über 20.000
+              Fahrzeugbegutachtungen.
+            </p>
+          </div>
+        </div>
+
+        <div class="team-member animate-on-scroll">
+          <div class="member-info">
+            <h3>Sophia Hoffmann</h3>
+            <div class="member-role">CTO & Innovation Lead</div>
+            <p class="member-desc">
+              Visionäre Technologie-Expertin, die die Zukunft des Autohandels
+              gestaltet.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Modern CTA Section -->
+    <section class="cta-section">
+      <div class="cta-content animate-on-scroll">
+        <h2>Starten Sie Ihre persönliche Erfolgsstory</h2>
+        <p>
+          Erhalten Sie bereits in 120 Minuten Ihr persönliches, unverbindliches
+          Spitzenangebot – kostenlos, transparent und fair
+        </p>
+        <a href="index.html#contact" class="cta-button">
+          Jetzt Top-Angebot sichern
+        </a>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+      <div class="footer-bg"></div>
+      <div class="footer-content">
+        <div class="footer-section">
+          <h3>Autoankauf Deutschland</h3>
+          <p>
+            Ihr zuverlässiger und vertrauensvoller Partner für den fairen, schnellen und unkomplizierten Autoverkauf
+            in ganz Deutschland – seit über 15 Jahren.
+          </p>
+          <div class="social-links">
+            <a href="https://wa.me/4917680602201" target="_blank" rel="noopener" class="social-link whatsapp-link" aria-label="WhatsApp Kontakt">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor" xmlns="http://www.w3.org/2000/svg">
+                <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/>
+              </svg>
+            </a>
+            <a href="#" class="social-link"></a>
+            <a href="#" class="social-link"></a>
+            <a href="#" class="social-link"></a>
+          </div>
+        </div>
+
+        <div class="footer-section">
+          <h3>Schnellzugriff</h3>
+          <a href="index.html#home">Startseite</a>
+          <a href="about.html">Über Uns</a>
+          <a href="index.html#our-purchases">Unsere Ankäufe</a>
+          <a href="index.html#contact">Kontakt</a>
+          <a href="impressum.html">Impressum</a>
+        </div>
+
+        <div class="footer-section">
+          <h3>Kontakt</h3>
+          <p>Berlin, Deutschland</p>
+          <p>+49 176 80602201</p>
+          <p>info@autoankaufadel.de</p>
+        </div>
+
+        <div class="footer-section">
+          <h3>Rechtliches</h3>
+          <a href="impressum.html">Impressum</a>
+          <a href="datenschutz.html">Datenschutz</a>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>&copy; 2024 Autoankauf Deutschland. Alle Rechte vorbehalten.</p>
+      </div>
+    </footer>
+
+    <script>
+      // Animationen laufen nur beim Laden der Seite - ohne Scroll
+      document.addEventListener("DOMContentLoaded", function () {
+        // Alle Elemente bewegen sich einmal beim Laden
+        const animatedElements = document.querySelectorAll(".animate-on-load");
+
+        animatedElements.forEach((element, index) => {
+          // Schrittweise Verzögerung nach Reihenfolge hinzufügen
+          const delay = index * 100;
+          element.style.animationDelay = `${delay}ms`;
+        });
+
+        // Scroll-Animationen initialisieren
+        initScrollAnimations();
+
+        // Mobiles Menü umschalten
+        const menuToggle = document.querySelector(".menu-toggle");
+        const mainMenu = document.getElementById("mainMenu");
+
+        menuToggle.addEventListener("click", function () {
+          mainMenu.classList.toggle("active");
+        });
+      });
+
+      // Scroll-Animation-Funktion
+      function initScrollAnimations() {
+        const scrollElements = document.querySelectorAll(".animate-on-scroll");
+
+        const elementInView = (el, dividend = 1) => {
+          const elementTop = el.getBoundingClientRect().top;
+          return (
+            elementTop <=
+            (window.innerHeight || document.documentElement.clientHeight) /
+              dividend
+          );
+        };
+
+        const displayScrollElement = (element) => {
+          element.classList.add("fade-in");
+
+          // Spezifische Animationsklassen basierend auf Elementtyp hinzufügen
+          if (element.classList.contains("timeline-item")) {
+            if (
+              element.classList.contains("timeline-item:nth-child(odd)") ||
+              (element.classList.contains("timeline-item") &&
+                !element.classList.contains("timeline-item:nth-child(even)"))
+            ) {
+              element.classList.add("slide-in-left");
+            } else {
+              element.classList.add("slide-in-right");
+            }
+          }
+        };
+
+        const handleScrollAnimation = () => {
+          scrollElements.forEach((el) => {
+            if (elementInView(el, 1.2)) {
+              displayScrollElement(el);
+            }
+          });
+        };
+
+        // Erste Überprüfung beim Laden der Seite
+        handleScrollAnimation();
+
+        // Scroll-Event-Listener hinzufügen
+        window.addEventListener("scroll", () => {
+          handleScrollAnimation();
+        });
+      }
+
+      function showLoginAlert() {
+        alert("Admin-Anmeldung wird geöffnet...");
+      }
+    </script>
+  </body>
+</html>

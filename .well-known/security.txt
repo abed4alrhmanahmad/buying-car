@@ -1,0 +1,4 @@
+Contact: mailto:32230379@students.liu.edu.lb
+Expires: 2026-12-31T23:59:59.000Z
+Preferred-Languages: en, de
+Canonical: https://autoankauf.wuaze.com/.well-known/security.txt

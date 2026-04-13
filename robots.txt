@@ -1,0 +1,21 @@
+# robots.txt for Autoankauf Deutschland
+# Allow all public content; block admin/auth endpoints
+
+User-agent: *
+Disallow: /login.php
+Disallow: /login_action.php
+Disallow: /logout.php
+Disallow: /admin_dashboard.php
+Disallow: /top_admin_control.php
+Disallow: /get_request_details.php
+Disallow: /delete_request.php
+Disallow: /send.php
+Disallow: /connection.php
+Disallow: /security.php
+Disallow: /uploads/
+Disallow: /*.sql$
+Disallow: /*.md$
+
+Sitemap: https://autoankauf.wuaze.com/sitemap.xml
+
+

@@ -1,0 +1,518 @@
+﻿<!DOCTYPE html>
+<html lang="de">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Autokauf in Unna - Kompletter Leitfaden | AutoVerkauf</title>
+    <meta name="description" content="Entdecken Sie die besten Möglichkeiten für den Autokauf in Unna. Umfassender Leitfaden mit Tipps, Händlern und Serviceanbietern.">
+    <meta name="keywords" content="Autokauf Unna, Gebrauchtwagen Unna, Auto kaufen Unna, Autohändler Unna">
+    <link rel="canonical" href="https://yourwebsite.com/cities/unna.html">
+    <style>
+        /* ===== NAVBAR ===== */
+        nav {
+          width: 100%;
+          position: fixed;
+          top: 0;
+          left: 0;
+          display: flex;
+          justify-content: space-between;
+          align-items: center;
+          padding: 15px 50px;
+          background: #fff;
+          box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+          z-index: 1000;
+        }
+        nav .logo {
+          color: #38bdf8;
+          font-weight: bold;
+          font-size: 1.5rem;
+        }
+        nav ul {
+          list-style: none;
+          display: flex;
+          gap: 30px;
+        }
+        nav ul li a {
+          color: #0f172a;
+          text-decoration: none;
+          transition: 0.3s;
+        }
+        nav ul li a:hover {
+          color: #38bdf8;
+        }
+        .dropdown {
+          position: relative;
+          display: inline-block;
+        }
+        .dropdown-content {
+          display: none;
+          position: absolute;
+          background-color: #fff;
+          min-width: 200px;
+          box-shadow: 0px 8px 16px 0px rgba(0, 0, 0, 0.2);
+          z-index: 1001;
+          border-radius: 8px;
+          padding: 10px 0;
+          max-height: 300px;
+          overflow-y: auto;
+        }
+        .dropdown:hover .dropdown-content {
+          display: block;
+        }
+        /* allow keyboard users to open the dropdown */
+        .dropdown:focus-within .dropdown-content {
+          display: block;
+        }
+        .dropdown-content a {
+          color: #0f172a;
+          padding: 12px 16px;
+          text-decoration: none;
+          display: block;
+          transition: 0.3s;
+        }
+        .dropdown-content a:hover {
+          background-color: #f8f9fa;
+          color: #38bdf8;
+        }
+        nav .login-btn {
+          padding: 8px 20px;
+          border: none;
+          border-radius: 8px;
+          background: #38bdf8;
+          color: #0f172a;
+          cursor: pointer;
+          transition: 0.3s;
+          font-weight: bold;
+          text-decoration: none;
+        }
+        nav .login-btn:hover {
+          background: #0ea5e9;
+          transform: scale(1.05);
+        }
+
+        /* Hide mobile admin button on desktop */
+        .mobile-admin {
+          display: none;
+        }
+
+        /* Mobile menu button */
+        .menu-toggle {
+          display: none;
+          background: transparent;
+          border: 1px solid #e5e7eb;
+          padding: 8px 10px;
+          border-radius: 8px;
+          cursor: pointer;
+        }
+
+                @media (max-width: 900px) {
+          nav {
+            padding: 8px 20px;
+            flex-direction: row;
+            justify-content: space-between;
+            align-items: center;
+            height: auto;
+            min-height: 50px;
+            margin-bottom: 0;
+          }
+          .menu-toggle {
+            display: inline-block;
+          }
+          nav ul {
+            display: none;
+            position: absolute;
+            top: 100%;
+            left: 0;
+            right: 0;
+            background: #fff;
+            flex-direction: column;
+            gap: 12px;
+            padding: 20px;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+            z-index: 1000;
+          }
+          nav.open ul {
+            display: flex;
+          }
+          .mobile-admin {
+            display: block;
+          }
+          .mobile-admin .login-btn {
+            width: 100%;
+            text-align: center;
+            margin-top: 10px;
+          }
+          .desktop-admin {
+            display: none;
+          }
+          .dropdown:hover .dropdown-content {
+            display: none;
+          }
+        }* { margin: 0; padding: 0; box-sizing: border-box; }
+        body { 
+            font-family: 'Arial', sans-serif; 
+            line-height: 1.6; 
+            color: #333; 
+            background: #f8f9fa;
+        }
+        .container { 
+            max-width: 1200px; 
+            margin: 0 auto; 
+            padding: 20px; 
+        }
+        .city-content h1 { color: #2c3e50; margin-bottom: 30px; margin-top: 80px; font-size: 2.5em; text-align: center; }
+        .content-section { 
+            margin-bottom: 40px; 
+            background: white; 
+            padding: 30px; 
+            border-radius: 10px; 
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+        }
+        .content-section h2 { 
+            color: #34495e; 
+            margin-bottom: 25px; 
+            font-size: 1.8em;
+            border-bottom: 2px solid #3498db;
+            padding-bottom: 10px;
+        }
+        .content-section p { 
+            margin-bottom: 15px; 
+            text-align: justify;
+            font-size: 1.1em;
+        }
+        @media (max-width: 768px) {
+            .container { padding: 10px; }
+            .city-content h1 { font-size: 1.8em; margin-top: 70px; }
+            .content-section { padding: 15px; }
+            .content-section h2 { font-size: 1.4em; }
+            .content-section p { font-size: 1em; line-height: 1.5; }
+        }
+        @media (max-width: 480px) {
+            .city-content h1 { font-size: 1.6em; margin-top: 80px; }
+            .content-section { padding: 12px; }
+            .content-section h2 { font-size: 1.2em; }
+            .content-section p { font-size: 0.9em; line-height: 1.4; }
+        }
+        @media (max-width: 360px) {
+            .city-content h1 { font-size: 1.4em; margin-top: 60px; }
+            .content-section { padding: 10px; }
+            .content-section h2 { font-size: 1.1em; }
+            .content-section p { font-size: 0.85em; line-height: 1.3; }
+        }
+            .city-content h1 { font-size: 2em; }
+            .content-section { padding: 20px; }
+        }
+        @media (max-width: 480px) {
+            .city-content h1 {
+                font-size: 1.8em;
+                margin-top: 80px;
+            }
+        }
+        @media (max-width: 360px) {
+        }
+            .city-content h1 { font-size: 2em; }
+            .content-section { padding: 20px; }
+        }
+        @media (max-width: 480px) {
+            .city-content h1 {
+                font-size: 1.8em;
+                margin-top: 80px;
+            }
+        }
+        @media (max-width: 360px) {
+        }
+            .city-content h1 { font-size: 2em; }
+            .content-section { padding: 20px; }
+        }
+            .city-content h1 { color: #2c3e50; margin-bottom: 30px; margin-top: 80px; font-size: 2.5em; text-align: center; }
+            .content-section { padding: 20px; }
+        }
+      /* ===== FOOTER STYLES ===== */
+        footer {
+          background: linear-gradient(135deg, #0f172a, #1e293b);
+          color: white;
+          padding: 80px 20px 40px;
+          position: relative;
+          overflow: hidden;
+        }
+
+        .footer-bg {
+          position: absolute;
+          top: 0;
+          left: 0;
+          width: 100%;
+          height: 100%;
+          background: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 1000"><polygon fill="rgba(56,189,248,0.05)" points="0,1000 1000,0 1000,1000"/></svg>');
+          background-size: cover;
+          opacity: 0.3;
+        }
+
+        .footer-content {
+          max-width: 1200px;
+          margin: auto;
+          display: grid;
+          grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+          gap: 50px;
+          position: relative;
+          z-index: 1;
+        }
+
+        .footer-section h3 {
+          color: #38bdf8;
+          margin-bottom: 25px;
+          font-size: 1.6rem;
+          font-weight: 700;
+        }
+
+        .footer-section p,
+        .footer-section a {
+          color: #ffffff;
+          line-height: 2;
+          transition: all 0.3s ease;
+          text-decoration: none;
+          font-size: 1.05rem;
+        }
+
+        .footer-section a:hover {
+          color: #38bdf8;
+          transform: translateX(5px);
+        }
+
+        .social-links {
+          display: flex;
+          gap: 15px;
+          margin-top: 20px;
+        }
+
+        .social-link {
+          width: 40px;
+          height: 40px;
+          background: rgba(56, 189, 248, 0.1);
+          border-radius: 50%;
+          display: flex;
+          align-items: center;
+          justify-content: center;
+          transition: all 0.3s ease;
+          color: white;
+          text-decoration: none;
+        }
+        
+        .social-link svg {
+          width: 24px;
+          height: 24px;
+        }
+        
+        .whatsapp-link {
+          background: rgba(37, 211, 102, 0.1) !important;
+        }
+        
+        .whatsapp-link svg {
+          fill: #25D366;
+        }
+
+        .social-link:hover {
+          background: #38bdf8;
+          transform: translateY(-3px);
+          box-shadow: 0 5px 15px rgba(56, 189, 248, 0.3);
+        }
+        
+        .whatsapp-link:hover {
+          background: #25D366 !important;
+        }
+        
+        .whatsapp-link:hover svg {
+          fill: white;
+        }
+
+        .footer-bottom {
+          text-align: center;
+          margin-top: 60px;
+          padding-top: 40px;
+          border-top: 2px solid rgba(56, 189, 248, 0.3);
+          color: #ffffff;
+          position: relative;
+          z-index: 1;
+          font-size: 1.1rem;
+        }
+      /* Footer Responsive Design */
+      @media (max-width: 768px) {
+        .footer-content {
+          grid-template-columns: 1fr;
+          text-align: center;
+          gap: 30px;
+        }
+        .social-links {
+          justify-content: center;
+        }
+        footer {
+          padding: 40px 20px 20px;
+        }
+      }
+      @media (max-width: 480px) {
+        .footer-section h3 {
+          font-size: 1.2rem;
+        }
+        .footer-section p,
+        .footer-section a {
+          font-size: 0.9rem;
+        }
+        .social-link {
+          width: 35px;
+          height: 35px;
+          font-size: 1rem;
+        }
+      }</style>
+</head>
+<body>
+    <nav role="navigation" aria-label="Hauptnavigation">
+        <div class="logo">Autoankauf</div>
+        <button class="menu-toggle" aria-label="Menü">Menü</button>
+        <ul id="mainMenu">
+          <li><a href="../index.html#home">Startseite</a></li>
+          <li><a href="../about.html">Über Uns</a></li>
+          <li class="dropdown">
+            <a href="#cities" aria-haspopup="true" aria-expanded="false" tabindex="0">Städte</a>
+            <div class="dropdown-content" id="citiesDropdown" role="menu">
+              <!-- Städte werden per JavaScript befüllt -->
+            </div>
+              
+          </li>
+          <li><a href="../index.html#our-purchases">Unsere Ankäufe</a></li>
+          <li><a href="../index.html#contact">Kontakt</a></li>
+          <li><a href="../impressum.html">Impressum</a></li>
+          <li class="mobile-admin">
+            <a href="../login.php" class="login-btn" onclick="showLoginAlert()">Admin-Anmeldung</a>
+          </li>
+          
+        </ul>
+        <a href="../login.php" class="login-btn desktop-admin" onclick="showLoginAlert()">Admin-Anmeldung</a>
+      </nav>
+
+
+    
+    <div class="container" style="margin-top: 70px;">
+        <div class="city-content">
+    <h1>Autokauf in Unna - Ihr kompletter Leitfaden</h1>
+    <div class="content-section">
+        <h2>Warum Unna der perfekte Ort für Ihren Autokauf ist</h2>
+        <p>Unna bietet als eine der führenden Städte in Deutschland eine einzigartige Kombination aus Vielfalt, Qualität und Service im Automobilsektor. Mit einer etablierten Infrastruktur und einem breiten Netzwerk von Händlern, Werkstätten und Serviceanbietern ist Unna der ideale Standort für Ihren nächsten Autokauf. Die Stadt verfügt über eine dynamische Automobilbranche, die sowohl traditionelle als auch innovative Ansätze im Fahrzeugverkauf vereint.</p>
+        <p>Die zentrale Lage von Unna ermöglicht es Käufern, aus einem umfangreichen Angebot verschiedener Fahrzeugtypen zu wählen. Von kompakten Stadtautos über robuste SUVs bis hin zu luxuriösen Limousinen - in Unna finden Sie garantiert das passende Fahrzeug für Ihre individuellen Bedürfnisse. Die lokalen Händler profitieren von der strategischen Positionierung der Stadt und können daher wettbewerbsfähige Preise und exzellente Serviceleistungen anbieten.</p>
+    </div>
+    <div class="content-section">
+        <h2>Fahrzeugtypen und Marken in Unna</h2>
+        <p>Die Automobilbranche in Unna zeichnet sich durch eine beeindruckende Vielfalt an Fahrzeugtypen und Marken aus. Deutsche Premium-Marken wie BMW, Mercedes-Benz und Audi sind hier ebenso vertreten wie internationale Hersteller aus Japan, Korea und anderen europäischen Ländern. Diese Vielfalt ermöglicht es Käufern, aus einem breiten Spektrum an Optionen zu wählen, die verschiedene Budgets und Präferenzen abdecken.</p>
+        <p>Besonders beliebt in Unna sind kompakte Fahrzeuge, die sich ideal für das Stadtleben eignen. Modelle wie der VW Golf, Ford Focus oder Opel Astra bieten eine perfekte Balance zwischen Effizienz und Komfort. Für Familien stehen geräumige SUVs und Minivans zur Verfügung, während Geschäftskunden auf elegante Limousinen und Business-Fahrzeuge zurückgreifen können. Elektrofahrzeuge gewinnen in Unna zunehmend an Bedeutung, wobei lokale Händler umfassende Beratung und Service für nachhaltige Mobilitätslösungen anbieten.</p>
+    </div>
+    <div class="content-section">
+        <h2>Kaufprozess und rechtliche Aspekte in Unna</h2>
+        <p>Der Kaufprozess in Unna folgt den deutschen Gesetzen und Vorschriften, die sowohl Käufer als auch Verkäufer schützen. Beim Kauf eines Gebrauchtwagens ist es wichtig, auf die Vollständigkeit der Dokumente zu achten. Der Fahrzeugbrief, die Zulassungsbescheinigung Teil II, und ein gültiger TÜV-Bericht sind unerlässlich. Seriöse Händler in Unna stellen sicher, dass alle erforderlichen Unterlagen ordnungsgemäß vorliegen und erklären dem Käufer alle relevanten Details.</p>
+        <p>Die rechtlichen Aspekte umfassen auch die Gewährleistung und das Rückgaberecht. In Deutschland haben Käufer bei gewerblichen Verkäufern ein 24-monatiges Gewährleistungsrecht auf Mängel, die bereits zum Zeitpunkt des Kaufs bestanden. Händler in Unna informieren ihre Kunden transparent über diese Rechte und bieten oft zusätzliche Garantien und Servicepakete an. Bei Privatverkäufen gelten andere Regeln, weshalb eine gründliche Prüfung des Fahrzeugs und der Dokumente besonders wichtig ist.</p>
+    </div>
+    <div class="content-section">
+        <h2>Finanzierung und Versicherung in Unna</h2>
+        <p>Die Finanzierungsmöglichkeiten in Unna sind vielfältig und flexibel. Lokale Banken und Kreditinstitute bieten spezialisierte Autokredite mit attraktiven Zinssätzen an. Viele Händler arbeiten mit Finanzierungspartnern zusammen und können direkt vor Ort Finanzierungsangebote erstellen. Diese Kooperationen ermöglichen es Käufern, den gesamten Kaufprozess an einem Ort abzuwickeln, was Zeit und Aufwand spart.</p>
+        <p>Die Versicherung ist ein weiterer wichtiger Aspekt beim Autokauf in Unna. Die Stadt verfügt über eine Vielzahl von Versicherungsanbietern, die spezialisierte Kfz-Versicherungen anbieten. Von der Haftpflichtversicherung bis zur Vollkasko-Versicherung stehen verschiedene Optionen zur Verfügung. Versicherungsmakler in Unna können dabei helfen, das beste Angebot für individuelle Bedürfnisse und das gewählte Fahrzeug zu finden. Die Kosten variieren je nach Fahrzeugtyp, Fahrerprofil und gewählter Deckung.</p>
+    </div>
+    <div class="content-section">
+        <h2>Service und Wartung nach dem Kauf</h2>
+        <p>Nach dem Kauf eines Fahrzeugs in Unna stehen zahlreiche Service- und Wartungsmöglichkeiten zur Verfügung. Die Stadt verfügt über ein dichtes Netzwerk von autorisierten Werkstätten, unabhängigen Mechanikern und Servicezentren. Diese Vielfalt ermöglicht es Fahrzeughaltern, den passenden Serviceanbieter für ihre Bedürfnisse und ihr Budget zu finden. Regelmäßige Wartung ist entscheidend für die Langlebigkeit und Zuverlässigkeit des Fahrzeugs.</p>
+        <p>Viele Händler in Unna bieten umfassende Servicepakete an, die Wartung, Reparaturen und Ersatzteile abdecken. Diese Pakete können langfristig Kosten sparen und sorgen für eine professionelle Betreuung des Fahrzeugs. Zusätzlich gibt es spezialisierte Werkstätten für bestimmte Marken oder Fahrzeugtypen, die über das entsprechende Fachwissen und die richtige Ausrüstung verfügen. Die Wahl des richtigen Serviceanbieters kann die Gesamtkosten des Fahrzeugbesitzes erheblich beeinflussen.</p>
+    </div>
+    <div class="content-section">
+        <h2>Zusammenfassung und Empfehlungen</h2>
+        <p>Unna bietet als Automobilstandort eine ideale Kombination aus Vielfalt, Qualität und Service. Die Stadt verfügt über eine etablierte Infrastruktur, die sowohl Käufer als auch Verkäufer unterstützt. Mit einer breiten Auswahl an Fahrzeugtypen, Marken und Serviceanbietern können Interessenten garantiert das passende Angebot für ihre individuellen Bedürfnisse finden. Die rechtlichen Rahmenbedingungen und das Finanzierungsumfeld sind transparent und kundenfreundlich gestaltet.</p>
+        <p>Für einen erfolgreichen Autokauf in Unna empfehlen wir, sich Zeit für die Recherche zu nehmen und verschiedene Händler und Angebote zu vergleichen. Eine gründliche Prüfung des Fahrzeugs und der Dokumente ist unerlässlich. Zusätzlich sollten Finanzierungs- und Versicherungsoptionen frühzeitig geprüft werden. Mit der richtigen Vorbereitung und Beratung wird der Autokauf in Unna zu einer positiven und erfolgreichen Erfahrung.</p>
+    </div>
+</div>
+    </div>
+  <!-- Footer -->
+  <footer>
+      <div class="footer-bg"></div>
+      <div class="footer-content">
+          <div class="footer-section">
+              <h3>Autoankauf Deutschland</h3>
+              <p>Ihr zuverlässiger und vertrauensvoller Partner für den fairen, schnellen und unkomplizierten Autoverkauf in ganz Deutschland – seit über 15 Jahren.</p>
+              <div class="social-links">
+                  <a href="https://wa.me/4917680602201" target="_blank" rel="noopener" class="social-link whatsapp-link" aria-label="WhatsApp Kontakt">
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor" xmlns="http://www.w3.org/2000/svg">
+                      <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/>
+                    </svg>
+                  </a>
+                  <a href="#" class="social-link"></a>
+                  <a href="#" class="social-link"></a>
+                  <a href="#" class="social-link"></a>
+              </div>
+          </div>
+          <div class="footer-section">
+              <h3>Schnellzugriff</h3>
+              <a href="../index.html#home">Startseite</a><br>
+              <a href="../index.html#about">Über Uns</a><br>
+              <a href="../index.html#our-purchases">Unsere Ankäufe</a><br>
+              <a href="../index.html#contact">Kontakt</a><br>
+              <a href="../impressum.html">Impressum</a>
+          </div>
+          <div class="footer-section">
+              <h3>Kontakt</h3>
+              <p>Unna, Deutschland</p>
+              <p>+49 176 80602201</p>
+              <p>info@autoankaufadel.de</p>
+          </div>
+          <div class="footer-section">
+              <h3>Unsere Öffnungszeiten</h3>
+              <p>Montag bis Freitag: 8:00 – 18:00 Uhr</p>
+              <p>Samstag: 9:00 – 14:00 Uhr</p>
+              <p>Sonntag: Geschlossen</p>
+              <p style="margin-top: 10px; font-size: 0.9rem; color: #9ca3af;">Notfälle: Nach Vereinbarung auch außerhalb der Öffnungszeiten</p>
+          </div>
+      </div>
+      <div class="footer-bottom">
+          <p>&copy; 2024 Autoankauf Deutschland. Alle Rechte vorbehalten.</p>
+      </div>
+  </footer>
+  
+  
+    <script>
+    // Mobile nav toggle
+    (function () {
+      const nav = document.querySelector("nav");
+      const toggle = document.querySelector(".menu-toggle");
+      if (toggle) {
+        toggle.addEventListener("click", function () {
+          nav.classList.toggle("open");
+        });
+      }
+    })();
+    // Show login alert
+    function showLoginAlert() {
+      alert("Das Admin-Login ist derzeit nicht verfügbar. Bitte kontaktieren Sie den Administrator.");
+      return false;
+    }
+    // Populate cities dropdown
+    const topCities = [
+      "Berlin", "Hamburg", "München", "Köln", "Frankfurt am Main",
+      "Stuttgart", "Düsseldorf", "Leipzig", "Dortmund", "Essen",
+      "Bremen", "Dresden", "Hannover", "Nürnberg", "Duisburg",
+      "Bochum", "Wuppertal", "Bielefeld", "Bonn", "Münster"
+    ];
+    function populateCitiesDropdown() {
+      const dropdown = document.getElementById("citiesDropdown");
+      if (!dropdown) return;
+      topCities.forEach((city) => {
+        const link = document.createElement("a");
+        const fileName = city
+          .toLowerCase()
+          .replace(/\s+/g, "-")
+          .replace(/[ä]/g, "ae")
+          .replace(/[ö]/g, "oe")
+          .replace(/[ü]/g, "ue")
+          .replace(/[ß]/g, "ss")
+          .replace(/[^a-z0-9-]/g, "") + ".html";
+        link.href = `../cities/${fileName}`;
+        link.textContent = city;
+        dropdown.appendChild(link);
+      });
+    }
+    document.addEventListener("DOMContentLoaded", populateCitiesDropdown);
+  </script>
+    </body>
+</html>
